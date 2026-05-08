@@ -1,0 +1,14 @@
+{
+  "name": "niqab-al-nukhba-netlify",
+  "version": "1.0.0",
+  "description": "Niqab Al-Nukhba - Netlify Deployment",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/functions": "^2.6.0",
+    "@supabase/supabase-js": "^2.39.0",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^2.0.0"
+  }
+}
